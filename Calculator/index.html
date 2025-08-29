@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="childCont">
+            <div class="calcScreen">
+                <input id="display" value="0" class="calcInput" type="text">
+            </div>
+            <div class="calcButtons">
+                <input class="calcButton" onclick="appendInput('1')" value="1" id="button1" type="button">
+                <input class="calcButton" onclick="appendInput('2')" value="2" id="button2" type="button">
+                <input class="calcButton" onclick="appendInput('3')" value="3" id="button3" type="button">
+                <input class="calcButton" onclick="appendInput('4')" value="4" id="button4" type="button">
+                <input class="calcButton" onclick="appendInput('5')" value="5" id="button5" type="button">
+            </div>
+            <div class="calcButtons">
+                <input class="calcButton" onclick="appendInput('6')" value="6" id="button6" type="button">
+                <input class="calcButton" onclick="appendInput('7')" value="7" id="button7" type="button">
+                <input class="calcButton" onclick="appendInput('8')" value="8" id="button8" type="button">
+                <input class="calcButton" onclick="appendInput('9')" value="9" id="button9" type="button">
+                <input class="calcButton" onclick="appendInput('0')" value="0" id="button0" type="button">
+            </div>
+            <div class="calcButtons">
+                <input class="calcButton" onclick="appendInput('00')" value="00" id="button00" type="button">
+                <input class="calcButton" onclick="appendInput('+')" value="+" id="button+" type="button">
+                <input class="calcButton" onclick="appendInput('-')" value="-" id="button-" type="button">
+                <input class="calcButton" onclick="appendInput('*')" value="*" id="button*" type="button">
+                <input class="calcButton" onclick="calc('')" value="=" id="button=" type="button">
+            </div>
+            <div class="calcButtons">
+                <input class="calcButton" onclick="appendInput('/')" value="/" id="button/" type="button">
+                <input class="calcButton" onclick="appendInput('{}')" value="{}" id="button{}" type="button">
+                <input class="calcButton" onclick="appendInput('[]')" value="[]" id="button[]" type="button">
+                <input class="calcButton" onclick="clearDisplay('AC')" value="AC" id="button." type="button">
+                <input class="calcButton" onclick="appendInput('%')" value="%" id="button%" type="button">
+            </div>
+        </div>
+    </div>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
